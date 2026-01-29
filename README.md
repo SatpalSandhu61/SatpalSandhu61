@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**SatpalSandhu61/SatpalSandhu61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a British software engineer, a graduate of The University Of Kent At Canterbury, where I studied Computers and Cybernetics.
 
-Here are some ideas to get you started:
+I'd like to think I've seen it all in my 40+ years working in IT. I started off writing educational software in BASIC, machine code and assembler.
+Since then I've coded in Pascal, Algol68, C, C++, Java, Javascript, GoLang and a few other languages!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've worked in a variety of areas - building marine control systems for large commercial ships, writing the operating software for mobile phones,
+designing a variety of distributed systems and high throughput financial systems, and finally to Distributed Ledgers/Blockchain.
+
+My career has also taken me overseas to Germany (AEG mobile systems), Denmark (Maersk Shipping), Saudi Arabia (Banque Saudi Fransi), and the USA (the New York Stock Exchange!)
+But nowadays I prefer to work remotely from the comfort of home, contracting through my own Ltd company.
+
+My philosophy is pretty old school - keep it simple!
+Having been in the position, on numerous occasions, where I've had to understand and fix someone else's broken software, I don't like overcomplication.
+If anyone has to pick up my code, I'd like them to be able to understand it without tearing out their hair.
+
+Find me on [LinkedIn](https://www.linkedin.com/in/satpalsandhu).
