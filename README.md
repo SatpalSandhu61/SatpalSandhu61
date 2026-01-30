@@ -15,3 +15,5 @@ Having been in the position, on numerous occasions, where I've had to understand
 If anyone has to pick up my code, I'd like them to be able to understand it without tearing out their hair.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/satpalsandhu).
+
+![cartoon](https://github.com/user-attachments/assets/b3121f38-2b8a-4d44-937a-46f79b4a1553)
