@@ -10,9 +10,9 @@ designing a variety of distributed systems and high throughput financial systems
 My career has also taken me overseas to Germany (AEG mobile systems), Denmark (Maersk Shipping), Saudi Arabia (Banque Saudi Fransi), and the USA (the New York Stock Exchange!)
 But nowadays I prefer to work remotely from the comfort of home, contracting through my own Ltd company.
 
-My philosophy is pretty old school - keep it simple!
-Having been in the position, on numerous occasions, where I've had to understand and fix someone else's broken software, I don't like overcomplication.
-If anyone has to pick up my code, I'd like them to be able to understand it without tearing out their hair.
+Many years ago, I took on an urgent contract where the client needed me to understand, debug and finish off a C++ application consisting of 10's of thousands of lines of code - with NO comments or meaningfull naming!
+This has coloured my approach over the years and my philosophy is 'keep it simple, keep it clear'.
+If anyone has to pick up my code, I'd like them to be able to understand it without tearing their hair out.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/satpalsandhu).
 
